@@ -1,3 +1,13 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+svg{
+  cursor: pointer;
+}
+svg:hover{
+  color:#ffffff;
+} 
+.btns{
+  cursor: pointer;
+}

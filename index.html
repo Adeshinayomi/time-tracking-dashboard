@@ -16,6 +16,7 @@
 </head>
 <body class="font-rubik">
   <main class="bg-Navy950 w-full flex flex-col justify-center items-center md:h-screen">
+    
     <section class="w-5/6 mx-auto mt-10 grid grid-cols-1 md:w-3/2 md:grid-cols-4 md:gap-4 md:items-stretch">
       <div class="w-full grid bg-Navy900 rounded-[1rem]">
         <div class="w-full flex space-x-4 bg-Purple600 p-10 rounded-[1rem] md:flex-col md:p-6 md:space-y-12 md:space-x-0">
@@ -26,140 +27,16 @@
           </div>
         </div>
         <div class="flex justify-between py-6 px-10 md:flex-col md:justify-start md:px-6 md:space-y-6 ">
-          <span class="text-Purple500 text-xl">Daily</span>
-          <span class="text-white text-xl">Weekly</span>
-          <span class="text-Purple500 text-xl">Monthly</span>
+          <span data-btn-id="Daily" class="btns text-Purple500 text-xl hover:text-white">Daily</span>
+          <span data-btn-id="Weekly" class="btns text-Purple500 text-white text-xl hover:text-white">Weekly</span>
+          <span data-btn-id="Monthly" class="btns text-Purple500 text-xl hover:text-white">Monthly</span>
         </div>
       </div>
-      <div class="grid md:grid-cols-3 gap-4 mt-8 md:col-span-3 md:mt-0">
-        <div class="w-full grid bg-Orange300 rounded-[1rem]">
-          <div class="w-full flex space-x-4 bg-Orange300 rounded-t-[1rem] p-6 relative md:p-6">
-            <img src="images/icon-work.svg" class="absolute right-10 top-0" alt="">
-          </div>
-          <div class="flex justify-between space-x-6 rounded-[1rem] shadow-xl bg-Navy900 p-8 z-20 md:flex-col md:items-start md:relative md:space-x-1 md:p-6 md:flex-col md:items-start md:relative md:space-x-1 md:p-6">
-            <div class="flex justify-center">
-              <div class="grid gap-3 md:gap-5">
-                <span class="text-white text-2xl">Work</span>
-                <h1 class="text-5xl text-white font-thin font-rubik">32hrs</h1>
-              </div>
-            </div>
-            <div class="w-full gap-4 items-center gap-2">
-              <div class="flex justify-end space-x-1 md:absolute md:top-10 md:right-5 md:z-40">
-                <span class="w-1.5 h-1.5 bg-Navy200 rounded-full"></span>
-                <span class="w-1.5 h-1.5 bg-Navy200 rounded-full"></span>
-                <span class="w-1.5 h-1.5 bg-Navy200 rounded-full"></span>
-              </div>
-              <h2 class="text-Navy200 text-md font-medium font-rubik md:mt-5"> Last Week - 36hrs </h2>
-            </div>
-          </div>
-        </div>
-        <div class="w-full grid  bg-Blue300 rounded-[1rem]">
-          <div class="w-full flex space-x-4 bg-Blue300 rounded-t-[1rem] p-6 relative md:p-6">
-            <img src="images/icon-play.svg" class="absolute right-10 top-0" alt="">
-          </div>
-          <div class="flex justify-between space-x-6 rounded-[1rem] shadow-xl bg-Navy900 p-8 z-20 md:flex-col md:items-start md:relative md:space-x-1 md:p-6 md:flex-col md:items-start md:relative md:space-x-1 md:p-6">
-            <div class="flex justify-center">
-              <div class="grid gap-3 md:gap-5">
-                <span class="text-white text-2xl">Play</span>
-                <h1 class="text-5xl text-white font-thin font-rubik">10hrs</h1>
-              </div>
-            </div>
-            <div class="grid gap-4 items-center">
-              <div class="flex justify-end space-x-1 md:absolute md:top-10 md:right-5 md:z-40">
-                <span class="w-1.5 h-1.5 bg-Navy200 rounded-full"></span>
-                <span class="w-1.5 h-1.5 bg-Navy200 rounded-full"></span>
-                <span class="w-1.5 h-1.5 bg-Navy200 rounded-full"></span>
-              </div>
-              <h2 class="text-Navy200 text-md font-medium font-rubik md:mt-5"> Last Week - 8hrs</h2>
-            </div>
-          </div>
-        </div>
-        <div class="w-full grid  bg-Pink400 rounded-[1rem]">
-          <div class="w-full flex space-x-4 bg-Pink400 rounded-t-[1rem] p-6 relative md:p-6">
-            <img src="images/icon-study.svg" class="absolute right-10 top-0" alt="">
-          </div>
-          <div class="flex justify-between space-x-6 rounded-[1rem] shadow-xl bg-Navy900 p-8 z-20 md:flex-col md:items-start md:relative md:space-x-1 md:p-6">
-            <div class="flex justify-center">
-              <div class="grid gap-3 md:gap-5">
-                <span class="text-white text-2xl">Study</span>
-                <h1 class="text-5xl text-white font-thin font-rubik">4hrs</h1>
-              </div>
-            </div>
-            <div class="grid gap-4 items-center">
-              <div class="flex justify-end space-x-1 flex justify-end space-x-1 md:absolute md:top-10 md:right-5 md:z-40">
-                <span class="w-1.5 h-1.5 bg-Navy200 rounded-full"></span>
-                <span class="w-1.5 h-1.5 bg-Navy200 rounded-full"></span>
-                <span class="w-1.5 h-1.5 bg-Navy200 rounded-full"></span>
-              </div>
-              <h2 class="text-Navy200 text-md font-medium font-rubik md:mt-5"> Last Week - 7hrs</h2>
-            </div>
-          </div>
-        </div>
-        <div class="w-full grid  bg-Green400 rounded-[1rem]">
-          <div class="w-full flex space-x-4 bg-Green400 rounded-t-[1rem] p-6 relative md:p-6">
-            <img src="images/icon-exercise.svg" class="absolute right-10 top-0" alt="">
-          </div>
-          <div class="flex justify-between space-x-6 rounded-[1rem] shadow-xl bg-Navy900 p-8 z-20 md:flex-col md:items-start md:relative md:space-x-1 md:p-6">
-            <div class="flex justify-center">
-              <div class="grid gap-3 md:gap-5">
-                <span class="text-white text-2xl">Exercise</span>
-                <h1 class="text-5xl text-white font-thin font-rubik">4hrs</h1>
-              </div>
-            </div>
-            <div class="grid gap-4 items-center">
-              <div class="flex justify-end space-x-1 flex justify-end space-x-1 md:absolute md:top-10 md:right-5 md:z-40">
-                <span class="w-1.5 h-1.5 bg-Navy200 rounded-full"></span>
-                <span class="w-1.5 h-1.5 bg-Navy200 rounded-full"></span>
-                <span class="w-1.5 h-1.5 bg-Navy200 rounded-full"></span>
-              </div>
-              <h2 class="text-Navy200 text-md font-medium font-rubik md:mt-5"> Last Week - 5hrs</h2>
-            </div>
-          </div>
-        </div>
-        <div class="w-full grid  bg-Purple700 rounded-[1rem]">
-          <div class="w-full flex space-x-4 bg-Purple700 rounded-t-[1rem] p-6 relative md:p-6">
-            <img src="images/icon-social.svg" class="absolute right-10 top-0" alt="">
-          </div>
-          <div class="flex justify-between space-x-6 rounded-[1rem] shadow-xl bg-Navy900 p-8 z-20 md:flex-col md:items-start md:relative md:space-x-1 md:p-6">
-            <div class="flex justify-center">
-              <div class="grid gap-3 md:gap-5">
-                <span class="text-white text-2xl">Social</span>
-                <h1 class="text-5xl text-white font-thin font-rubik">5hrs</h1>
-              </div>
-            </div>
-            <div class="grid gap-4 items-center">
-              <div class="flex justify-end space-x-1 flex justify-end space-x-1 md:absolute md:top-10 md:right-5 md:z-40">
-                <span class="w-1.5 h-1.5 bg-Navy200 rounded-full"></span>
-                <span class="w-1.5 h-1.5 bg-Navy200 rounded-full"></span>
-                <span class="w-1.5 h-1.5 bg-Navy200 rounded-full"></span>
-              </div>
-              <h2 class="text-Navy200 text-md font-medium font-rubik md:mt-5"> Last Week - 10hrs </h2>
-            </div>
-          </div>
-        </div>
-        <div class="w-full grid  bg-Yellow300 rounded-[1rem]">
-          <div class="w-full flex space-x-4 bg-Yellow300 rounded-t-[1rem] p-6 relative md:p-6">
-            <img src="images/icon-self-care.svg" class="absolute right-10 top-0" alt="">
-          </div>
-          <div class="flex justify-between space-x-6 rounded-[1rem] shadow-xl bg-Navy900 p-8 z-20 md:flex-col md:items-start md:relative md:space-x-1 md:p-6">
-            <div class="flex justify-center">
-              <div class="grid gap-3 md:gap-5">
-                <span class="text-white text-2xl">Self Care</span>
-                <h1 class="text-5xl text-white font-thin font-rubik">2hrs</h1>
-              </div>
-            </div>
-            <div class="grid gap-4 items-center">
-              <div class="flex justify-end space-x-1 flex justify-end space-x-1 md:absolute md:top-10 md:right-5 md:z-40">
-                <span class="w-1.5 h-1.5 bg-Navy200 rounded-full"></span>
-                <span class="w-1.5 h-1.5 bg-Navy200 rounded-full"></span>
-                <span class="w-1.5 h-1.5 bg-Navy200 rounded-full"></span>
-              </div>
-              <h2 class="text-Navy200 text-md font-medium font-rubik md:mt-5"> Last Week - 2hrs</h2>
-            </div>
-          </div>
-        </div>
+      <div class="layout grid md:grid-cols-3 gap-4 mt-8 md:col-span-3 md:mt-0">
+       
       </div>
     </section>
+
     <div class="attribution mt-5 text-white">
       Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. 
       Coded by <a href="https://github.com/adeshinayomi">Adeshina</a>.
@@ -169,3 +46,134 @@
   <script src="script.js"></script>
 </body>
 </html>
+
+
+
+
+<!-- <div data-card-id="Work" class="cards w-full grid bg-Orange300 rounded-[1rem]">
+          <div class="w-full flex space-x-4 bg-Orange300 rounded-t-[1rem] p-6 relative md:p-6">
+            <img src="images/icon-work.svg" class="absolute right-10 top-0" alt="">
+          </div>
+          <div class="flex justify-between space-x-6 rounded-[1rem] shadow-xl bg-Navy900 p-8 z-20 md:flex-col md:items-start md:relative md:space-x-1 md:p-6">
+            <div class="flex justify-center">
+              <div class="grid gap-3 md:gap-5">
+                <span class="text-white text-2xl">Work</span>
+                <h1 class="hour text-5xl text-white font-thin font-rubik">32hrs</h1>
+              </div>
+            </div>
+            <div class="grid gap-4 items-center">
+              <div class="flex justify-end space-x-1 md:absolute md:top-10 md:right-5 md:z-40">
+                <span class="w-1.5 h-1.5 bg-Navy200 rounded-full"></span>
+                <span class="w-1.5 h-1.5 bg-Navy200 rounded-full"></span>
+                <span class="w-1.5 h-1.5 bg-Navy200 rounded-full"></span>
+              </div>
+              <h2 class="prev text-Navy200 text-md font-medium font-rubik md:mt-5"> Last Week - 36hrs</h2>
+            </div>
+          </div>
+        </div>
+        <div data-card-id="Play"  class="cards w-full grid  bg-Blue300 rounded-[1rem]">
+          <div class="w-full flex space-x-4 bg-Blue300 rounded-t-[1rem] p-6 relative md:p-6">
+            <img src="images/icon-play.svg" class="absolute right-10 top-0" alt="">
+          </div>
+          <div class="flex justify-between space-x-6 rounded-[1rem] shadow-xl bg-Navy900 p-8 z-20 md:flex-col md:items-start md:relative md:space-x-1 md:p-6">
+            <div class="flex justify-center">
+              <div class="grid gap-3 md:gap-5">
+                <span class="text-white text-2xl">Play</span>
+                <h1 class="hour text-5xl text-white font-thin font-rubik">10hrs</h1>
+              </div>
+            </div>
+            <div class="grid gap-4 items-center">
+              <div class="flex justify-end space-x-1 md:absolute md:top-10 md:right-5 md:z-40">
+                <span class="w-1.5 h-1.5 bg-Navy200 rounded-full"></span>
+                <span class="w-1.5 h-1.5 bg-Navy200 rounded-full"></span>
+                <span class="w-1.5 h-1.5 bg-Navy200 rounded-full"></span>
+              </div>
+              <h2 class="prev text-Navy200 text-md font-medium font-rubik md:mt-5"> Last Week - 8hrs</h2>
+            </div>
+          </div>
+        </div>
+        <div data-card-id="Study"  class="cards w-full grid  bg-Pink400 rounded-[1rem]">
+          <div class="w-full flex space-x-4 bg-Pink400 rounded-t-[1rem] p-6 relative md:p-6">
+            <img src="images/icon-study.svg" class="absolute right-10 top-0" alt="">
+          </div>
+          <div class="flex justify-between space-x-6 rounded-[1rem] shadow-xl bg-Navy900 p-8 z-20 md:flex-col md:items-start md:relative md:space-x-1 md:p-6">
+            <div class="flex justify-center">
+              <div class="grid gap-3 md:gap-5">
+                <span class="text-white text-2xl">Study</span>
+                <h1 class="hour text-5xl text-white font-thin font-rubik">4hrs</h1>
+              </div>
+            </div>
+            <div class="grid gap-4 items-center">
+              <div class="flex justify-end space-x-1 flex justify-end space-x-1 md:absolute md:top-10 md:right-5 md:z-40">
+                <span class="w-1.5 h-1.5 bg-Navy200 rounded-full"></span>
+                <span class="w-1.5 h-1.5 bg-Navy200 rounded-full"></span>
+                <span class="w-1.5 h-1.5 bg-Navy200 rounded-full"></span>
+              </div>
+              <h2 class="prev text-Navy200 text-md font-medium font-rubik md:mt-5"> Last Week - 7hrs</h2>
+            </div>
+          </div>
+        </div>
+        <div data-card-id="Exercise"  class="cards w-full grid  bg-Green400 rounded-[1rem]">
+          <div class="w-full flex space-x-4 bg-Green400 rounded-t-[1rem] p-6 relative md:p-6">
+            <img src="images/icon-exercise.svg" class="absolute right-10 top-0" alt="">
+          </div>
+          <div class="flex justify-between space-x-6 rounded-[1rem] shadow-xl bg-Navy900 p-8 z-20 md:flex-col md:items-start md:relative md:space-x-1 md:p-6">
+            <div class="flex justify-center">
+              <div class="grid gap-3 md:gap-5">
+                <span class="text-white text-2xl">Exercise</span>
+                <h1 class="hour text-5xl text-white font-thin font-rubik">4hrs</h1>
+              </div>
+            </div>
+            <div class="grid gap-4 items-center">
+              <div class="flex justify-end space-x-1 flex justify-end space-x-1 md:absolute md:top-10 md:right-5 md:z-40">
+                <span class="w-1.5 h-1.5 bg-Navy200 rounded-full"></span>
+                <span class="w-1.5 h-1.5 bg-Navy200 rounded-full"></span>
+                <span class="w-1.5 h-1.5 bg-Navy200 rounded-full"></span>
+              </div>
+              <h2 class="prev text-Navy200 text-md font-medium font-rubik md:mt-5"> Last Week - 5hrs</h2>
+            </div>
+          </div>
+        </div>
+        <div data-card-id="Social"  class="cards w-full grid  bg-Purple700 rounded-[1rem]">
+          <div class="w-full flex space-x-4 bg-Purple700 rounded-t-[1rem] p-6 relative md:p-6">
+            <img src="images/icon-social.svg" class="absolute right-10 top-0" alt="">
+          </div>
+          <div class="flex justify-between space-x-6 rounded-[1rem] shadow-xl bg-Navy900 p-8 z-20 md:flex-col md:items-start md:relative md:space-x-1 md:p-6">
+            <div class="flex justify-center">
+              <div class="grid gap-3 md:gap-5">
+                <span class="text-white text-2xl">Social</span>
+                <h1 class="hour text-5xl text-white font-thin font-rubik">5hrs</h1>
+              </div>
+            </div>
+            <div class="grid gap-4 items-center">
+              <div class="flex justify-end space-x-1 flex justify-end space-x-1 md:absolute md:top-10 md:right-5 md:z-40">
+                <span class="w-1.5 h-1.5 bg-Navy200 rounded-full"></span>
+                <span class="w-1.5 h-1.5 bg-Navy200 rounded-full"></span>
+                <span class="w-1.5 h-1.5 bg-Navy200 rounded-full"></span>
+              </div>
+              <h2 class="prev text-Navy200 text-md font-medium font-rubik md:mt-5"> Last Week - 10hrs </h2>
+            </div>
+          </div>
+        </div>
+        <div data-card-id="Self Care"  class="cards w-full grid  bg-Yellow300 rounded-[1rem]">
+          <div class="w-full flex space-x-4 bg-Yellow300 rounded-t-[1rem] p-6 relative md:p-6">
+            <img src="images/icon-self-care.svg" class="absolute right-10 top-0" alt="">
+          </div>
+          <div class="flex justify-between space-x-6 rounded-[1rem] shadow-xl bg-Navy900 p-8 z-20 md:flex-col md:items-start md:relative md:space-x-1 md:p-6">
+            <div class="flex justify-center">
+              <div class="grid gap-3 md:gap-5">
+                <span class="text-white text-2xl">Self Care</span>
+                <h1 class="hour text-5xl text-white font-thin font-rubik">2hrs</h1>
+              </div>
+            </div>
+            <div class="grid gap-4 items-center">
+              <div class="flex justify-end space-x-1 flex justify-end space-x-1 md:absolute md:top-10 md:right-5 md:z-40">
+                <span class="w-1.5 h-1.5 bg-Navy200 rounded-full"></span>
+                <span class="w-1.5 h-1.5 bg-Navy200 rounded-full"></span>
+                <span class="w-1.5 h-1.5 bg-Navy200 rounded-full"></span>
+              </div>
+              <h2 class="prev text-Navy200 text-md font-medium font-rubik md:mt-5"> Last Week - 2hrs</h2>
+            </div>
+          </div>
+        </div> -->
+ 
